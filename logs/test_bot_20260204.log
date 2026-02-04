@@ -1,0 +1,109 @@
+2026-02-04 17:22:22 - __main__ - INFO - ==================================================
+2026-02-04 17:22:22 - __main__ - INFO - Бот запущен
+2026-02-04 17:22:22 - __main__ - INFO - Токен бота:
+2026-02-04 17:22:22 - __main__ - INFO - Результаты будут отправляться администратору:
+2026-02-04 17:22:22 - __main__ - INFO - Логи сохраняются в папку: logs
+2026-02-04 17:22:22 - __main__ - INFO - Результаты сохраняются в папку: results
+2026-02-04 17:22:22 - __main__ - INFO - ==================================================
+2026-02-04 17:22:22 - aiogram.dispatcher - INFO - Start polling
+2026-02-04 17:22:23 - aiogram.dispatcher - INFO - Run polling for bot @vasilisahelp_bot id=7228378924 - 'vasilisa_hr'
+2026-02-04 17:22:23 - __main__ - INFO - Пользователь 8336219717 (@hr_globalpas) написал /start
+2026-02-04 17:22:23 - __main__ - INFO - Администратор 8336219717 (@hr_globalpas) начал диалог
+2026-02-04 17:22:24 - aiogram.event - INFO - Update id=432335873 is handled. Duration 498 ms by bot id=7228378924
+2026-02-04 17:22:44 - __main__ - INFO - Пользователь 1756232469 (@moonlightdom) написал /start
+2026-02-04 17:22:44 - __main__ - INFO - Кандидат 1756232469 (@moonlightdom) начал диалог
+2026-02-04 17:22:44 - aiogram.event - INFO - Update id=432335874 is handled. Duration 383 ms by bot id=7228378924
+2026-02-04 17:22:55 - __main__ - INFO - Пользователь 1756232469 (@moonlightdom) ввел имя: максим
+2026-02-04 17:22:56 - aiogram.event - INFO - Update id=432335875 is handled. Duration 254 ms by bot id=7228378924
+2026-02-04 17:23:03 - __main__ - INFO - Пользователь 1756232469 (максим) отправил резюме: https://hh.ru/resume/1234567890abcdef...
+2026-02-04 17:23:03 - __main__ - INFO - Резюме пользователя 1756232469 принято: https://hh.ru/resume/1234567890abcdef
+2026-02-04 17:23:03 - aiogram.event - INFO - Update id=432335876 is handled. Duration 180 ms by bot id=7228378924
+2026-02-04 17:23:05 - __main__ - INFO - Пользователь 1756232469 (максим) начал тест
+2026-02-04 17:23:06 - aiogram.event - INFO - Update id=432335877 is handled. Duration 517 ms by bot id=7228378924
+2026-02-04 17:23:08 - __main__ - INFO - Пользователь 1756232469 (максим) ответил на вопрос 1: вариант 3
+2026-02-04 17:23:09 - aiogram.event - INFO - Update id=432335878 is handled. Duration 617 ms by bot id=7228378924
+2026-02-04 17:23:11 - __main__ - INFO - Пользователь 1756232469 (максим) ответил на вопрос 2: вариант 2
+2026-02-04 17:23:12 - aiogram.event - INFO - Update id=432335879 is handled. Duration 480 ms by bot id=7228378924
+2026-02-04 17:23:13 - __main__ - INFO - Пользователь 1756232469 (максим) ответил на вопрос 3: вариант 3
+2026-02-04 17:23:14 - aiogram.event - INFO - Update id=432335880 is handled. Duration 459 ms by bot id=7228378924
+2026-02-04 17:23:15 - __main__ - INFO - Пользователь 1756232469 (максим) ответил на вопрос 4: вариант 1
+2026-02-04 17:23:16 - aiogram.event - INFO - Update id=432335881 is handled. Duration 434 ms by bot id=7228378924
+2026-02-04 17:23:16 - __main__ - INFO - Пользователь 1756232469 (максим) ответил на вопрос 5: вариант 1
+2026-02-04 17:23:17 - aiogram.event - INFO - Update id=432335882 is handled. Duration 471 ms by bot id=7228378924
+2026-02-04 17:23:18 - __main__ - INFO - Пользователь 1756232469 (максим) ответил на вопрос 6: вариант 0
+2026-02-04 17:23:18 - aiogram.event - INFO - Update id=432335883 is handled. Duration 443 ms by bot id=7228378924
+2026-02-04 17:23:19 - __main__ - INFO - Пользователь 1756232469 (максим) ответил на вопрос 7: вариант 3
+2026-02-04 17:23:20 - aiogram.event - INFO - Update id=432335884 is handled. Duration 502 ms by bot id=7228378924
+2026-02-04 17:23:21 - __main__ - INFO - Пользователь 1756232469 (максим) пропустил вопрос 8
+2026-02-04 17:23:22 - aiogram.event - INFO - Update id=432335885 is handled. Duration 580 ms by bot id=7228378924
+2026-02-04 17:23:24 - __main__ - INFO - Пользователь 1756232469 (максим) пропустил вопрос 9
+2026-02-04 17:23:24 - aiogram.event - INFO - Update id=432335886 is handled. Duration 457 ms by bot id=7228378924
+2026-02-04 17:23:25 - __main__ - INFO - Пользователь 1756232469 (максим) пропустил вопрос 10
+2026-02-04 17:23:25 - aiogram.event - INFO - Update id=432335887 is handled. Duration 464 ms by bot id=7228378924
+2026-02-04 17:23:28 - __main__ - INFO - Пользователь 1756232469 возвращается к вопросу 10
+2026-02-04 17:23:29 - aiogram.event - INFO - Update id=432335888 is handled. Duration 543 ms by bot id=7228378924
+2026-02-04 17:23:30 - __main__ - INFO - Пользователь 1756232469 (максим) ответил на вопрос 10: вариант 3
+2026-02-04 17:23:30 - aiogram.event - INFO - Update id=432335889 is handled. Duration 435 ms by bot id=7228378924
+2026-02-04 17:23:31 - aiogram.event - INFO - Update id=432335890 is handled. Duration 307 ms by bot id=7228378924
+2026-02-04 17:23:33 - aiogram.event - INFO - Update id=432335891 is handled. Duration 483 ms by bot id=7228378924
+2026-02-04 17:23:33 - aiogram.event - INFO - Update id=432335892 is handled. Duration 462 ms by bot id=7228378924
+2026-02-04 17:23:34 - __main__ - INFO - Пользователь 1756232469 (максим) перешел к вопросу 28 из навигации
+2026-02-04 17:23:34 - aiogram.event - INFO - Update id=432335893 is handled. Duration 557 ms by bot id=7228378924
+2026-02-04 17:23:38 - __main__ - INFO - Пользователь 1756232469 (максим) ответил на вопрос 28: вариант 1
+2026-02-04 17:23:38 - aiogram.event - INFO - Update id=432335894 is handled. Duration 428 ms by bot id=7228378924
+2026-02-04 17:23:39 - __main__ - INFO - Пользователь 1756232469 (максим) ответил на вопрос 11: вариант 1
+2026-02-04 17:23:40 - aiogram.event - INFO - Update id=432335895 is handled. Duration 434 ms by bot id=7228378924
+2026-02-04 17:23:45 - __main__ - INFO - Пользователь 1756232469 (максим) досрочно завершил тест
+2026-02-04 17:23:45 - __main__ - INFO - Завершение теста для пользователя 1756232469
+2026-02-04 17:23:45 - __main__ - INFO - Результат пользователя 1756232469 сохранен в файл: results\result_1756232469_20260204_172345.json
+2026-02-04 17:23:45 - __main__ - INFO - Результат пользователя 1756232469 (максим) сохранен в файл: results\result_1756232469_20260204_172345.json
+2026-02-04 17:23:46 - __main__ - INFO - Результат отправлен пользователю 1756232469 (максим)
+2026-02-04 17:24:09 - __main__ - INFO - Полные результаты отправлены администратору 8336219717 для пользователя 1756232469
+2026-02-04 17:24:09 - __main__ - INFO - ИТОГ ТЕСТА для пользователя 1756232469 (максим): 3/46 (6.5%), время: 00:40, правильно: 3, неправильно: 7, пропущено: 36
+2026-02-04 17:24:09 - aiogram.event - INFO - Update id=432335896 is handled. Duration 24335 ms by bot id=7228378924
+2026-02-04 17:30:35 - aiogram.dispatcher - INFO - Polling stopped
+2026-02-04 17:30:35 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-02-04 17:30:35 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7228378924)
+2026-02-04 17:30:35 - aiogram.dispatcher - INFO - Polling stopped for bot @vasilisahelp_bot id=7228378924 - 'vasilisa_hr'
+2026-02-04 17:30:35 - __main__ - INFO - Бот остановлен пользователем
+2026-02-04 17:47:08 - __main__ - INFO - ==================================================
+2026-02-04 17:47:08 - __main__ - INFO - Бот запущен
+2026-02-04 17:47:08 - __main__ - INFO - Токен бота: 7228378924...
+2026-02-04 17:47:08 - __main__ - INFO - Результаты будут отправляться администратору: [8336219717]
+2026-02-04 17:47:08 - __main__ - INFO - Логи сохраняются в папку: logs
+2026-02-04 17:47:08 - __main__ - INFO - Результаты сохраняются в папку: results
+2026-02-04 17:47:08 - __main__ - INFO - ==================================================
+2026-02-04 17:47:08 - aiogram.dispatcher - INFO - Start polling
+2026-02-04 17:47:09 - aiogram.dispatcher - INFO - Run polling for bot @vasilisahelp_bot id=7228378924 - 'vasilisa_hr'
+2026-02-04 17:47:17 - __main__ - INFO - Пользователь 1756232469 (@moonlightdom) написал /start
+2026-02-04 17:47:17 - __main__ - INFO - Кандидат 1756232469 (@moonlightdom) начал диалог
+2026-02-04 17:47:18 - aiogram.event - INFO - Update id=432335897 is handled. Duration 882 ms by bot id=7228378924
+2026-02-04 17:47:23 - __main__ - INFO - Пользователь 1756232469 (@moonlightdom) ввел имя: Максим
+2026-02-04 17:47:24 - aiogram.event - INFO - Update id=432335898 is handled. Duration 212 ms by bot id=7228378924
+2026-02-04 17:47:32 - __main__ - INFO - Пользователь 1756232469 (Максим) отправил резюме: https://hh.ru/resume/1234567890abcdef...
+2026-02-04 17:47:32 - __main__ - INFO - Резюме пользователя 1756232469 принято: https://hh.ru/resume/1234567890abcdef
+2026-02-04 17:47:32 - aiogram.event - INFO - Update id=432335899 is handled. Duration 168 ms by bot id=7228378924
+2026-02-04 17:47:33 - __main__ - INFO - Пользователь 1756232469 (Максим) начал тест
+2026-02-04 17:47:34 - aiogram.event - INFO - Update id=432335900 is handled. Duration 564 ms by bot id=7228378924
+2026-02-04 17:47:35 - __main__ - INFO - Пользователь 1756232469 (Максим) ответил на вопрос 1: вариант 3
+2026-02-04 17:47:36 - aiogram.event - INFO - Update id=432335901 is handled. Duration 610 ms by bot id=7228378924
+2026-02-04 17:47:37 - __main__ - INFO - Пользователь 1756232469 (Максим) ответил на вопрос 2: вариант 4
+2026-02-04 17:47:37 - aiogram.event - INFO - Update id=432335902 is handled. Duration 512 ms by bot id=7228378924
+2026-02-04 17:47:39 - __main__ - INFO - Пользователь 1756232469 (Максим) ответил на вопрос 3: вариант 4
+2026-02-04 17:47:39 - aiogram.event - INFO - Update id=432335903 is handled. Duration 498 ms by bot id=7228378924
+2026-02-04 17:47:41 - __main__ - INFO - Пользователь 1756232469 (Максим) ответил на вопрос 4: вариант 0
+2026-02-04 17:47:42 - aiogram.event - INFO - Update id=432335904 is handled. Duration 505 ms by bot id=7228378924
+2026-02-04 17:47:46 - __main__ - INFO - Пользователь 1756232469 (Максим) ответил на вопрос 5: вариант 3
+2026-02-04 17:47:46 - aiogram.event - INFO - Update id=432335905 is handled. Duration 424 ms by bot id=7228378924
+2026-02-04 17:47:49 - __main__ - INFO - Пользователь 1756232469 (Максим) пропустил вопрос 6
+2026-02-04 17:47:49 - aiogram.event - INFO - Update id=432335906 is handled. Duration 579 ms by bot id=7228378924
+2026-02-04 17:47:50 - __main__ - INFO - Пользователь 1756232469 (Максим) ответил на вопрос 7: вариант 4
+2026-02-04 17:47:51 - aiogram.event - INFO - Update id=432335907 is handled. Duration 442 ms by bot id=7228378924
+2026-02-04 17:47:52 - __main__ - INFO - Пользователь 1756232469 (Максим) досрочно завершил тест
+2026-02-04 17:47:52 - __main__ - INFO - Завершение теста для пользователя 1756232469
+2026-02-04 17:47:52 - __main__ - INFO - Результат пользователя 1756232469 сохранен в файл: results\result_1756232469_20260204_174752.json
+2026-02-04 17:47:52 - __main__ - INFO - Результат пользователя 1756232469 (Максим) сохранен в файл: results\result_1756232469_20260204_174752.json
+2026-02-04 17:47:52 - __main__ - INFO - Результат отправлен пользователю 1756232469 (Максим)
+2026-02-04 17:48:16 - __main__ - INFO - Полные результаты отправлены администратору 8336219717 для пользователя 1756232469
+2026-02-04 17:48:16 - __main__ - INFO - ИТОГ ТЕСТА для пользователя 1756232469 (Максим): 6/46 (13.0%), время: 00:18, отвечено: 6, пропущено: 40
+2026-02-04 17:48:16 - aiogram.event - INFO - Update id=432335908 is handled. Duration 24706 ms by bot id=7228378924
